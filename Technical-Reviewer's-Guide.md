@@ -19,7 +19,7 @@ versions of a shorter program and describing the evolution at each stage. These
 cases will be handled by the editorial team, so please rope us in if
 issues of overall structure pop up unexpectedly.
 
-What the is contribution process and where do reviews fit in?
+What is the contribution process and where do reviews fit in?
 -------------------------------------------------------------
 
 Here is a rough outline of the contribution process:
