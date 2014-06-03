@@ -44,7 +44,7 @@ What is the schedule for code and chapter completion?
 
 First drafts of code are expected in the repo by end of February, latest.
 
-First drafts of chapters are roughly targeted at late April or early May. 
+First drafts of chapters are roughly targeted at late June. 
 
 WARNING: These deadlines are subject to massive disruption :)
 
@@ -56,7 +56,7 @@ review.  We'll try our best to match you up to something based on your language
 preferences, area of expertise, or any explicitly stated preferences you may
 have.
 
-What are the mechanics of performing a code review?
+What are the mechanics of performing a review?
 ------------------------------------------------------------
 
 Code reviews are performed on GitHub. All technical reviewers will require a
@@ -65,7 +65,7 @@ using anything super advanced to do these reviews. If you're familiar with a
 diff tool and posting comments on conversation threads, that should be enough
 to do your job :)
 
-Contributors submit code by forking the 500 Lines repo and sending pull
+Contributors submit code (and often chapters) by forking the 500 Lines repo and sending pull
 requests. Any changes to these submissions during the initial review process
 are done by updating the PR, so reviewers can always see a snapshot of the
 whole contribution by using the Files Changed tab. Individual commits can also
@@ -83,7 +83,7 @@ Post a "Looks good to me", and mention [@MichaelDiBernardo](https://github.com/M
 in your comment so that he can merge the pull-request. (The mention is optional
 but greatly appreciated!)
 
-What should I be commenting on?
+What should I be commenting on during a code review?
 -------------------------------
 
 Code for 500 Lines or Less is going to be read in book-format by relatively
@@ -117,8 +117,21 @@ consideration (e.g. issues of overflow/underflow not handled by the algorithm
 statement or the underlying runtime, resource constraints, other noisy
 real-world problems.)
 
+What should I be commenting on during a chapter review?
+-------------------------------------------------------
+1. Do you feel like there is a 'story' to the chapter? Did that story pull you in?
+2. Is the treatment of the material appropriate to the audience (junior engineers 2-3yrs into a CS degree?)
+3. Are there parts in the chapter where you had to slow down and read something several times to understand it? If so, could the idea be presented differently? (e.g. supplemented with a diagram)
+4. Are concepts and code presented in an order that seems natural to you? 
+5. Does the chapter provide sufficient background / supporting material to understand the specific implementation being discussed?
+6. Do you feel like the implementation and explanation differ significantly from how someone would solve this problem "in the real world"? If so, does the text acknowledge this and explain the major differences?
+7. What did you learn from this chapter?
+8. Did you have unanswered questions? What were they?
+
+These questions are not intended to be all-inclusive. If you notice something that you think is worth mentioning, mention it. If you notice that several of your comments are forming a theme that weren't addressed in this section, consider adding it here.
+
 Who should I ask if I have any questions?
 -----------------------------------------
 
-Just email [Michael DiBernardo](mailto:mikedebo@gmail.com), or mention
+Email [Michael DiBernardo](mailto:mikedebo@gmail.com), or mention
 [@MichaelDiBernardo](https://github.com/MichaelDiBernardo) in your comments on GitHub.
