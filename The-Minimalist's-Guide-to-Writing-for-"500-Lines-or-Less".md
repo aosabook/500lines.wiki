@@ -35,3 +35,6 @@ Outlining from here should be easier than if you'd started with the outline firs
 
 ### Example Chapters
 - We will post here and announce on mailing list as these become available.
+
+### Other resources
+- The Etherpad notes from our June writing tutorial with Greg Wilson lives here: https://etherpad.mozilla.org/500lines
