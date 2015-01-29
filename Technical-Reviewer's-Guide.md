@@ -39,15 +39,6 @@ Here is a rough outline of the contribution process:
 13. Tech reviewer is assigned to chapter draft (this may be the original reviewer, or a different one. We're not sure yet.)  
 14. Similar feedback loop to 7-9 occurs until reviewers, contributor, and editorial staff come to a final consensus on completion.
 
-What is the schedule for code and chapter completion?
------------------------------------------------------
-
-First drafts of code are expected in the repo by end of February, latest.
-
-First drafts of chapters are roughly targeted at late June. 
-
-WARNING: These deadlines are subject to massive disruption :)
-
 How do I know what to review?
 -----------------------------
 
