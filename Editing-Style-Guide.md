@@ -1,0 +1,383 @@
+# Style sheet for POSA
+
+Originally created by [Amy Brown][amy] for AOSA II. Modified by Tavish Armstrong for POSA, then by Mike DiBernardo and Amy Brown for 500 Lines. 
+
+[amy]: http://www.amyrbrown.ca/
+
+Feel free to add your own items to the alphabetical list if there are things you always have to look up or are not sure of. Please also add correct spellings of proper names.
+
+### Copyediting Checklist (Please read these and check them off as you go)
+
+- [ ] copyedit
+- [ ] check headers
+- [ ] consistent header levels
+- [ ] capitalization correct
+- [ ] check figures for size - reduce size where possible and desirable
+- [ ] check format of figure captions
+- [ ] make sure figure references use \\aosafigref, not just \\ref
+
+
+### Footnotes 
+
+*  No footnotes which are just links to Wikipedia. If it’s obviously
+    something you can look up on Wikipedia, remove the footnote. If it’s
+    something so weird that it might not occur to people to even look it
+    up, add a brief description to the footnote and keep the Wikipedia
+    URL.
+* If linking to github, make sure it is not a link to a file on a master
+  branch. Pick the most recent commit and use that in place of master in the
+  URL.
+* Footnote markers go after a terminating period, but before a comma or semi-colon. 
+  No space before footnote markers.
+
+### Special symbols 
+
+*  No smileys. Duh.
+*  Use “and” instead of & (unless it’s in code or the name of
+    something, obviously).
+*  Items in bulleted lists should be treated as sentences (capital
+    letter at start, period at end) if any one of the points in the list
+    is a sentence; if all items in the list are phrases or sentence
+    fragments, leave first letter lowercase and do not terminate with a
+    period.
+
+### Headers 
+
+*  "Section Headers in Header Case Like This"
+*  Capitalize first word in headers even if it is a technical term
+    which is not usually capitalized (e.g., Wai-test in Yesod chapter)
+    -- unless it’s the name of the subject of the chapter and has been
+    lowercased throughout. In that case, try and rewrite the header so
+    the lowercase word is not the first word.
+* Capitalize sub-words in hyphenated words as usual, so "Peer-to-Peer", "User-Interaction Testing" 
+
+### Tables, figures, captions 
+
+*  Figure captions in sentence case (capitalize first word and proper
+    nouns only) with no terminating period (unless the caption is a
+    sentence). Several sentences okay; copyedit as body text.
+    * "Figure 1.1: A thing in the software"
+*  Pay special attention to text after verbatim code blocks - if it is
+    a continuation of the paragraph before the code, unindent it (with
+    \\noindent)
+
+### Dates and Numbers 
+
+* Spell out numbers less than 10 that do not denote a specific
+    measured value.
+*  1990s (no apostrophe)
+*  mid-’90s (apostrophe before)
+*  Use commas in large numbers (e.g., 10,000 not 10 000).
+
+### International English 
+
+* Keep English/American spellings as written by the author - just make
+    sure they are consistent within the chapter.
+* Make a note in a comment at the top of the .tex/.markdown file as to whether
+    the spelling is American or English.
+
+### Punctuation 
+
+*  Closed em-dash (i.e., no spaces around it).
+*  No spaces around slashes.
+*  No apostrophe when pluralizing acronyms with no internal period:
+    IDs, IPs, IDEs.
+*  Place terminal punctuation outside quotation marks unless the
+    punctuation is part of the quotation (see Copyeditor’s Handbook, p.
+    78).
+* "It has" should not contract to "it's".
+*  Keep exclamation marks to an absolute minimum - no more than two per
+    chapter. Software performance is more exciting than software architecture,
+    but still not that exciting. (Sorry. ;)  )
+* For singular words that end in s, form the possessive with `'s`, not just the apostrophe.
+  * e.g., Node.js's
+
+### Abbreviations and acronyms 
+
+*  I/O not IO
+*  PHP not php
+*  HTML not html unless in a filename
+*  URL not url
+*  KB, MB, GB, with a space between the numeral and the unit: 1 KB, not
+    1KB
+*  kbps (kilobits per second), KB/s (kilobytes per second)
+*  Don’t set TeX and LaTeX in backslashes - we don’t have any other
+    logos in the book, I don’t see why we should have these. (Except
+    in the colophon.)
+*  i.e., e.g., are acceptable but should be followed by a comma.
+*  etc. (with period)
+*  no periods in degree abbreviations: PhD, MA, BMath, etc.
+
+### Formatting 
+
+*  First use of an unfamiliar term (or a familiar term in an unfamiliar
+    context) is set in italics - don’t use quotation marks.
+*  Use \\aosafigure for figures and \\aosafigref for references to
+    figures
+*  Use \\aosaenumerate and \\aosaitemize for lists.
+*  All URLs should be in \\footnotes.
+*  Space between citations and text.
+*  Use thinspaces in code, e.g.: \\code{git\\,init\\,--bare}
+*  Use \\code for (this is subject to discussion and change):
+  *  identifiers
+  *  command line commands
+  *  directory and file names
+  *  email addresses
+  *  file extensions
+
+* * * * *
+
+### A 
+
+application (not app )
+
+application-level (adj.)
+
+ad hoc (no hyphen)
+
+Autotools (proper n.) refer to them as "the Autotools"
+
+### B 
+
+backend (n.) (changed this since everyone uses backend) (contrast with
+“front end”)
+
+back-end (adj.)
+
+bachelor’s degree (not just “bachelor’s in Math”)
+
+Boolean
+
+### C 
+
+caching
+
+client-side (adj.)
+
+CMake
+
+code base
+
+command-line interface
+
+command instead of command-line for a specific invocation of a command
+
+callback (n., adj.)
+
+### D 
+
+data set (two words)
+
+dynamically typed (no hyphen)
+
+### E 
+
+e-commerce
+
+email
+
+end user (n.)
+
+end-user (adj.)
+
+Euclidean (adj.)
+
+edge detection (adj.) (no hyphen)
+
+### F 
+
+front end (n.) (contrast with “backend”, one word)
+
+front-end (adj.)
+
+focused
+
+fault-tolerant (adj.)
+
+flowchart (n.)
+
+### G 
+
+gcc (proper n.)
+
+* Use `gcc` if it is referring to the command. This is a bit fuzzy.
+
+Git (proper n.)
+
+GitHub (proper n.)
+
+garbage-collected (adj.)
+
+### H 
+
+HTML
+
+HTTP
+
+high-level (adj.)
+
+high-performance (adj.)
+
+hostname (n.)
+
+hard-code (v.)
+
+hard-coded (adj.)
+
+### I-J-K 
+
+indexes
+
+Inversion of Control
+
+I/O not IO
+
+JSON
+
+Internet (n.) (adj.)
+
+JavaScript
+
+JavaBean
+
+### L 
+
+learned, not learnt
+
+language-specific (adj.)
+
+lower-level (adj.)
+
+### M 
+
+Makefile
+
+middleware, pl. middleware (n.)
+
+message passing (adj.) (no adjective because it is a “common compound
+noun” - CH, p. 139)
+
+metadata (n.)
+
+### N-O 
+
+Node.js (the library/platform)
+
+non-profit (adj., n.)
+
+non-blocking (adj.)
+
+open source (n., adj.) (no capitals, no hyphen when used as adj.)
+
+object-relational mapping (hyphen)
+
+object-oriented (adj.)
+
+optimization (n.)
+
+nonlinear, nonlinearly (adj., adv.)
+
+ongoing (adj.)
+
+OpenJPEG
+
+### P 
+
+plugin
+
+plaintext (in context of cryptography), plain text (otherwise)
+
+Python (capitalize)
+
+### Q-R 
+
+run time (n.) - the time during which a program is running
+
+run-time (adj.)
+
+Racc (proper n.)
+
+repository (n.) (not repo)
+
+reentrant (adj.)
+
+reengineer (v.)
+
+read-only (adj.)
+
+round-trip (adj., n.)
+
+### S 
+
+server-side (adj.)
+
+shared-nothing (architecture)
+
+Service-Oriented Architecture
+
+single-threaded (adj.)† what does the sword mean here?
+
+a/an SQL (leave as written but ensure consistency within each chapter)
+
+statically typed (no hyphen because first ends in -ly)
+
+Slowloris (web server attack)
+
+schema-less
+
+specced (v.) (not spec’d)
+
+standalone (adj.)
+
+setup (n.)
+
+set up (v.)
+
+shutdown (n.)
+
+shut down (v.)
+
+switchover (n.)
+
+special-purpose (adj.))
+
+side effect
+
+### T 
+
+type-safe (adj.)
+
+type check (v., n., adj.)
+
+third-party (adj.) (not 3rd)
+
+top-level (adj.)
+
+tradeoff (n.)
+
+### U-V 
+
+URL
+
+versus (spell out) (except in headers, captions)
+
+Unix (not UNIX)
+
+use case (n.)
+
+use-case (adj.)
+
+### W-X-Y-Z 
+
+website
+
+workaround (n.)
+
+Yacc (proper n.)
+
+YAML
+
+web server
+
+
+
