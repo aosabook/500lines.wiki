@@ -1,4 +1,4 @@
-# Style sheet for POSA
+# Style sheet for 500 Lines
 
 Originally created by [Amy Brown][amy] for AOSA II. Modified by Tavish Armstrong for POSA, then by Mike DiBernardo and Amy Brown for 500 Lines. 
 
