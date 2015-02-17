@@ -237,7 +237,7 @@ JSON
 
 Internet (n.) (adj.)
 
-JavaScript (use "JavaScript" on first use, optionally JS thereafter (I think -- still thinking about this))
+JavaScript (use "JavaScript" on first use, optionally JS thereafter)
 
 JavaBean
 
