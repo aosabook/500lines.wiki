@@ -145,6 +145,8 @@ backend (n.) (changed this since everyone uses backend) (contrast with
 
 back-end (adj.)
 
+backtick (n.) for this: `
+
 bachelor’s degree (not just “bachelor’s in Math”)
 
 Boolean
