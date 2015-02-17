@@ -32,7 +32,7 @@ Feel free to add your own items to the alphabetical list if there are things you
 
 ### Special symbols 
 
-*  No smileys. Duh.
+*  No smileys.
 *  Use “and” instead of & (unless it’s in code or the name of
     something, obviously).
 *  Items in bulleted lists should be treated as sentences (capital
@@ -68,6 +68,7 @@ Feel free to add your own items to the alphabetical list if there are things you
 *  1990s (no apostrophe)
 *  mid-’90s (apostrophe before)
 *  Use commas in large numbers (e.g., 10,000 not 10 000).
+*  Do not format numbers as code -- numbers don't need any special formatting unless they would be formatted specially if they were text; i.e., in quotes if you're quoting the number, or italicized if you need to emphasize the number.
 
 ### International English 
 
