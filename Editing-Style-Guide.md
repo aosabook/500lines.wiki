@@ -237,7 +237,7 @@ JSON
 
 Internet (n.) (adj.)
 
-JavaScript
+JavaScript (use "JavaScript" on first use, optionally JS thereafter (I think -- still thinking about this))
 
 JavaBean
 
@@ -259,6 +259,8 @@ message passing (adj.) (no adjective because it is a “common compound
 noun” - CH, p. 139)
 
 metadata (n.)
+
+mojibake (n.) - when non-Latin text is mangled by encoding errors
 
 ### N-O 
 
