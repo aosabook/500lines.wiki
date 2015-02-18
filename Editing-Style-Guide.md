@@ -201,6 +201,8 @@ flowchart (n.)
 
 ### G 
 
+*g* (abbv.) unit indicating average acceleration caused by gravity on Earth
+
 gcc (proper n.)
 
 * Use `gcc` if it is referring to the command. This is a bit fuzzy.
