@@ -374,15 +374,16 @@ use-case (adj.)
 
 ### W-X-Y-Z 
 
-website
+web (n.) - no cap
+
+website (n.)
+
+web server (n.)
 
 workaround (n.)
 
 Yacc (proper n.)
 
 YAML
-
-web server
-
 
 
