@@ -191,7 +191,7 @@ edge detection (adj.) (no hyphen)
 
 filename (n.) (contrast with "file system", two words)
 
-file system (n.) (contrast with "filename", one word)
+file system (n., adj.) (contrast with "filename", one word)
 
 front end (n.) (contrast with “backend”, one word)
 
