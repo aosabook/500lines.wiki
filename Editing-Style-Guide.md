@@ -229,6 +229,8 @@ hard-code (v.)
 
 hard-coded (adj.)
 
+hysteresis (n.)
+
 ### I-J-K 
 
 indexes
