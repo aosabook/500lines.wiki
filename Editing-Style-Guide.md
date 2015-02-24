@@ -127,6 +127,11 @@ Feel free to add your own items to the alphabetical list if there are things you
   *  file extensions
 
 * * * * *
+## Words and Terms To Note
+
+### Terms beginning with a number or symbol
+
+2D, 3D (noun., adj.)
 
 ### A 
 
