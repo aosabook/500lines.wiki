@@ -79,6 +79,7 @@ Feel free to add your own items to the alphabetical list if there are things you
 
 ### Punctuation 
 
+* Names of Design Patterns (as defined in the book by Gamma, Helm, Johnson and Vlissides) are treated as proper nouns; i.e., capitalized.
 *  Closed em-dash (i.e., no spaces around it).
 *  No spaces around slashes.
 *  No apostrophe when pluralizing acronyms with no internal period:
