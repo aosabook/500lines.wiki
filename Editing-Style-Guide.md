@@ -334,9 +334,13 @@ shared-nothing (architecture)
 
 Service-Oriented Architecture
 
-single-threaded (adj.)† what does the sword mean here?
+Simula 67 (n., programming language)
+
+single-threaded (adj.)
 
 a/an SQL (leave as written but ensure consistency within each chapter)
+
+Smalltalk (n., programming language)
 
 statically typed (no hyphen because first ends in -ly)
 
