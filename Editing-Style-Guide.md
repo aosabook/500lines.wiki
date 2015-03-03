@@ -129,7 +129,7 @@ Feel free to add your own items to the alphabetical list if there are things you
 
 ### For Reference
 
-(FOLDOC - the Free Online Dictionary of Computing)[http://foldoc.org/] is useful.
+[FOLDOC - the Free Online Dictionary of Computing](http://foldoc.org/) is useful.
 
 * * * * *
 ## Words and Terms To Note
