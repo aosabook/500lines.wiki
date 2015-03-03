@@ -302,7 +302,9 @@ OpenJPEG
 
 ### P 
 
-plugin
+PARC (n., Palo Alto Research Center) 
+
+plugin (n.)
 
 plaintext (in context of cryptography), plain text (otherwise)
 
@@ -399,6 +401,8 @@ website (n.)
 web server (n.)
 
 workaround (n.)
+
+Xerox (proper n.)
 
 Yacc (proper n.)
 
