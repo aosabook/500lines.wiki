@@ -127,6 +127,10 @@ Feel free to add your own items to the alphabetical list if there are things you
   *  email addresses
   *  file extensions
 
+### For Reference
+
+(FOLDOC - the Free Online Dictionary of Computing)[http://foldoc.org/] is useful.
+
 * * * * *
 ## Words and Terms To Note
 
