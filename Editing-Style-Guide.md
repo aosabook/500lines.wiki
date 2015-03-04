@@ -269,6 +269,8 @@ language-specific (adj.)
 
 lower-level (adj.)
 
+Lua (proper noun, programming language)
+
 ### M 
 
 Makefile
