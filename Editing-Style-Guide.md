@@ -375,6 +375,8 @@ special-purpose (adj.))
 
 side effect
 
+Synod (n.) -- ref. to Lamport paper "The Part-Time Parliament" -- note capital
+
 ### T 
 
 type-safe (adj.)
