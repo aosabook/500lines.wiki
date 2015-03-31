@@ -285,6 +285,8 @@ metadata (n.)
 
 mojibake (n.) - when non-Latin text is mangled by encoding errors
 
+Multi-Paxos (n.)
+
 ### N-O 
 
 Node.js (the library/platform)
@@ -310,6 +312,8 @@ OpenJPEG
 ### P 
 
 PARC (n., Palo Alto Research Center) 
+
+Paxos (n., note capital) -- also Simple Paxos, Multi-Paxos
 
 plugin (n.)
 
@@ -342,6 +346,8 @@ server-side (adj.)
 shared-nothing (architecture)
 
 Service-Oriented Architecture
+
+Simple Paxos (n.)
 
 Simula 67 (n., programming language)
 
