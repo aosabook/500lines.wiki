@@ -385,6 +385,8 @@ special-purpose (adj.))
 
 side effect
 
+subclass (n.) (all one word)
+
 Synod (n.) -- ref. to Lamport paper "The Part-Time Parliament" -- note capital
 
 ### T 
