@@ -190,6 +190,10 @@ dynamically typed (no hyphen)
 
 e-commerce
 
+edge case (n.) (two words)
+
+edge detection (adj.) (no hyphen)
+
 email
 
 end user (n.)
@@ -197,8 +201,6 @@ end user (n.)
 end-user (adj.)
 
 Euclidean (adj.)
-
-edge detection (adj.) (no hyphen)
 
 ### F 
 
