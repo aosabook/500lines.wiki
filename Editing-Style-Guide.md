@@ -387,6 +387,8 @@ side effect
 
 subclass (n.) (all one word)
 
+Swartz, Paul (n.) -- creator of pyvm2
+
 Synod (n.) -- ref. to Lamport paper "The Part-Time Parliament" -- note capital
 
 ### T 
