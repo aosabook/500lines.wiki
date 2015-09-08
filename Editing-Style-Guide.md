@@ -6,7 +6,7 @@ Originally created by [Amy Brown][amy] for AOSA II. Modified by Tavish Armstrong
 
 Feel free to add your own items to the alphabetical list if there are things you always have to look up or are not sure of. Please also add correct spellings of proper names.
 
-### Copyediting Checklist (Please read these and check them off as you go)
+### Copyediting Checklist
 
 - [ ] copyedit
 - [ ] check headers
