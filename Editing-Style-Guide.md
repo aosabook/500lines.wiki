@@ -323,6 +323,8 @@ plugin (n.)
 
 plaintext (in context of cryptography), plain text (otherwise)
 
+Power, Russell (n., au. of "How fast can we make interpreted Python?")
+
 Python (capitalize)
 
 ### Q-R 
@@ -342,6 +344,8 @@ reengineer (v.)
 read-only (adj.)
 
 round-trip (adj., n.)
+
+Rubinsteyn, Alex (n., au. of "How fast can we make interpreted Python?")
 
 ### S 
 
