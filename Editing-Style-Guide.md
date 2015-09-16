@@ -272,6 +272,8 @@ learned, not learnt
 
 language-specific (adj.)
 
+Logo (n., language)
+
 lower-level (adj.)
 
 Lua (proper noun, programming language)
