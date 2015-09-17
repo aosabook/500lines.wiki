@@ -423,11 +423,13 @@ use-case (adj.)
 
 ### W-X-Y-Z 
 
-web (n.) - no cap
+web (n.) -- no cap
 
 website (n.)
 
 web server (n.)
+
+web worker (n.) -- note no caps
 
 workaround (n.)
 
