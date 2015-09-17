@@ -67,7 +67,7 @@ Feel free to add your own items to the alphabetical list if there are things you
 * Spell out numbers less than 10 that do not denote a specific
     measured value.
 *  1990s (no apostrophe)
-*  mid-’90s (apostrophe before)
+*  ’90s (apostrophe before)
 *  Use commas in large numbers (e.g., 10,000 not 10 000).
 *  Do not format numbers as code -- numbers don't need any special formatting unless they would be formatted specially if they were text; i.e., in quotes if you're quoting the number, or italicized if you need to emphasize the number.
 
