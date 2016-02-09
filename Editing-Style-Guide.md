@@ -153,7 +153,7 @@ Autotools (proper n.) refer to them as "the Autotools"
 
 ### B 
 
-backend (n.) (changed this since everyone uses backend) (contrast with
+backend (n.) (contrast with
 “front end”)
 
 back-end (adj.)
@@ -161,6 +161,8 @@ back-end (adj.)
 backtick (n.) for this: `
 
 bachelor’s degree (not just “bachelor’s in Math”)
+
+BLOB (n.) Binary Large OBject (note all caps)
 
 Boolean
 
