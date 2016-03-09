@@ -45,6 +45,7 @@ Feel free to add your own items to the alphabetical list if there are things you
 
 * Chapter titles are level one (#), section titles level two (##), and so on.
 *  "Section Headers in Header Case Like This"
+    * Except fourth-level headers (####) which should be in sentence case
 *  Capitalize first word in headers even if it is a technical term
     which is not usually capitalized (e.g., Wai-test in Yesod chapter)
     -- unless it’s the name of the subject of the chapter and has been
