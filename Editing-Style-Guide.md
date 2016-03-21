@@ -263,6 +263,8 @@ Inversion of Control
 
 I/O not IO
 
+JAR (n., Java ARchive)
+
 JSON
 
 Internet (n.) (adj.)
