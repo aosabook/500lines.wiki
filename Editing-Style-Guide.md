@@ -142,6 +142,8 @@ Feel free to add your own items to the alphabetical list if there are things you
 
 ### A 
 
+active-pixel sensor (n.)
+
 Applesoft BASIC (n.)
 
 application (not app )
