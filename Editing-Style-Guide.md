@@ -65,8 +65,7 @@ Feel free to add your own items to the alphabetical list if there are things you
 
 ### Dates and Numbers 
 
-* Spell out numbers less than 10 that do not denote a specific
-    measured value.
+* Write out numbers less than 10 (unless you are reporting the result of a specific calculation or measurement); e.g, "Hex colors are six characters long", "The resulting dividend was 6.0".  
 *  1990s (no apostrophe)
 *  ’90s (apostrophe before)
 *  Use commas in large numbers (e.g., 10,000 not 10 000).
