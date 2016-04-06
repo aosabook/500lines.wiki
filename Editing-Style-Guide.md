@@ -178,6 +178,8 @@ CMake
 
 code base
 
+Comet (web application model) (note capital)
+
 command-line interface
 
 command instead of command-line for a specific invocation of a command
@@ -279,6 +281,8 @@ learned, not learnt
 language-specific (adj.)
 
 Logo (n., language)
+
+long poll (two words)
 
 lower-level (adj.)
 
