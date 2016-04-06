@@ -437,6 +437,8 @@ web (n.) -- no cap
 
 website (n.)
 
+WebSocket (note caps)
+
 web server (n.)
 
 web worker (n.) -- note no caps
