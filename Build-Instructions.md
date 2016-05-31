@@ -2,7 +2,7 @@
 
 * Pandoc
 * LaTeX
-* Python 2
+* Python 2 with virtualenv/pip
 
 ## Build instructions
 ### Set up virtualenv and install Python dependencies
